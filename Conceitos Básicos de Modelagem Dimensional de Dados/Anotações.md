@@ -1,0 +1,5 @@
+Em vários cenários, tomar decisões pode ser uma tarefa muito complexa. Isso ocorre porque existem inúmeros fatores que influenciam no resultado, e boa parte deles está fora de nosso controle. Então, ter uma base de dados confiável é muito importante, pois, com eles, conseguimos ter uma visão mais clara do que podemos realizar e a que risco estamos expostos.
+
+De fato, ter dados confiáveis é o passo inicial para realizar análises, mas precisamos avançar nesse processo. Nesse contexto, entra o modelo multidimensional de dados, que organiza os dados de forma a possibilitar o estudo detalhado de um processo. Há duas formas de realizar a modelagem multidimensional: modelo estrela e modelo floco de neve.
+
+O modelo estrela é indicado quando são feitas poucas atualizações nas tabelas de dimensão, enquanto o modelo floco de neve deve ser escolhido quando essas atualizações são realizadas frequentemente. O principal impacto desses modelos está no tempo necessário para atualizar e consultar os dados.

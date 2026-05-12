@@ -1,0 +1,4 @@
+As aplicações de Big Data são caracterizadas pelos 5 Vs: Volume, Velocidade, Variedade, Valor e Veracidade dos dados. Essas características são determinantes para a aplicação de tecnologias e de estratégias de desenvolvimento, operação e manutenção.
+
+
+As aplicações de Big Data são naturalmente complexas. Dificilmente, você vai seguir um caminho linear para desenvolver projetos, operá-los e dar manutenção. No caso tratado na questão, o sistema já está em operação, e seu desafio é dar manutenção a ele. Portanto, a melhor estratégia para começar a trabalhar é conhecer os detalhes de como o sistema opera por meio do mapeamento de seus aspectos estruturais e operacionais, com cada um dos 5 Vs: Volume, Velocidade, Variedade, Valor e Veracidade dos dados.
